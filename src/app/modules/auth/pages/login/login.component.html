@@ -1,0 +1,14 @@
+<p>login works!</p>
+<ul>
+    <li *ngFor="let u of users">
+        <span class="user-id">{{ u.id }}</span>
+        <span class="username-display">{{ u.username }}</span>
+        <span class="separator">-</span>
+        <span class="email-display">{{ u.email | lowercase }}</span>
+        <button (click)="updateUser(u.id)">Update User</button> 
+        <button (click)="deleteUser(u.id)">Delete User</button>
+    </li>
+</ul>
+
+<button (click)="postUser()">Post User</button>
+<button (click)="login()">Login</button>

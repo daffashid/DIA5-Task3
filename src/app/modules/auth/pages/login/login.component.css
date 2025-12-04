@@ -1,0 +1,43 @@
+/* Styling untuk header (paragraf) */
+p {
+  font-size: 1.5em;
+  font-weight: bold;
+  color: #333; /* Dark gray */
+  border-bottom: 2px solid #007bff; /* Blue underline */
+  padding-bottom: 5px;
+  margin-bottom: 15px;
+}
+
+/* Styling untuk daftar utama */
+ul {
+  list-style: none; /* Menghilangkan bullet point */
+  padding: 0;
+  margin: 20px 0;
+  border: 1px solid #ccc; /* Border luar */
+  border-radius: 8px; /* Sudut membulat */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Sedikit bayangan */
+}
+
+/* Styling untuk setiap item daftar */
+li {
+  padding: 10px 15px;
+  border-bottom: 1px solid #eee; /* Garis pemisah antar item */
+  font-family: Arial, sans-serif;
+}
+
+/* Efek hover pada item daftar */
+li:hover {
+  background-color: #f8f9fa; /* Light gray background on hover */
+}
+
+/* Menghilangkan border bawah pada item terakhir */
+li:last-child {
+  border-bottom: none;
+}
+
+/* Styling untuk ID agar menonjol */
+li span.user-id {
+  font-weight: bold;
+  color: #007bff; /* Blue color */
+  margin-right: 10px;
+}
